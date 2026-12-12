@@ -3,7 +3,7 @@ body {
   font-size: 16px;
   line-height: 1.5;
   color: #111;
-  background: white;
+  background: #fff9ed;
   max-width: 720px;
   margin: 32px auto;
   padding: 0 18px;
@@ -13,6 +13,11 @@ h1 { font-size: 30px; }
 h2 { font-size: 21px; margin: 24px 0 8px; }
 p, ul { margin: 8px 0; }
 ul { padding-left: 22px; }
+
+section {
+  background: #b4e4d6;
+  box-shadow: 0 0 0 12px #b4e4d6;
+}
 
 iframe {
   display: block;
